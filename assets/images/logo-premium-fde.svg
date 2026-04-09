@@ -1,0 +1,115 @@
+<svg width="1400" height="620" viewBox="0 0 1400 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="481" y1="76" x2="919" y2="258" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D7B16A"/>
+      <stop offset="0.38" stop-color="#F1D9A1"/>
+      <stop offset="0.72" stop-color="#B48436"/>
+      <stop offset="1" stop-color="#8A6328"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="558" y1="98" x2="842" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C6972"/>
+      <stop offset="0.5" stop-color="#4C8B94"/>
+      <stop offset="1" stop-color="#173E4C"/>
+    </linearGradient>
+    <linearGradient id="inkgrad" x1="434" y1="358" x2="966" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A2233"/>
+      <stop offset="1" stop-color="#0F1523"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 160) rotate(90) scale(150 260)">
+      <stop offset="0" stop-color="#FFF8EE" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#EFE6D8" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#EFE6D8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nodeGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) scale(1)">
+      <stop offset="0" stop-color="#F7ECD0"/>
+      <stop offset="0.6" stop-color="#E4C98B"/>
+      <stop offset="1" stop-color="#D0A95B"/>
+    </radialGradient>
+        <filter id="nodeBlur" x="0" y="0" width="1400" height="620" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.8"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="700" cy="154" rx="224" ry="118" fill="url(#halo)" opacity="0.95"/>
+
+  <!-- emblem cradle -->
+  <path d="M466 252C526 248 584 267 640 290C676 305 693 315 700 322C707 315 724 305 760 290C816 267 874 248 934 252"
+        stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M497 224C546 221 596 236 642 257C675 272 692 283 700 290C708 283 725 272 758 257C804 236 854 221 903 224"
+        stroke="#EFDDB3" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- left page / pipeline wing -->
+  <path d="M530 251C554 233 576 211 599 186C622 159 641 130 657 98C664 84 682 84 690 98C699 114 705 135 708 162V272C688 259 650 243 611 234C583 227 555 225 530 251Z"
+        fill="url(#teal)"/>
+  <path d="M510 245C545 221 579 190 608 154C632 124 651 92 666 58"
+        stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M542 240C569 217 595 191 619 160C638 136 655 109 668 80"
+        stroke="#F3E1B6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M558 233C586 205 613 175 635 145"
+        stroke="#D9B778" stroke-width="4.2" stroke-linecap="round" stroke-opacity="0.78"/>
+
+  <!-- right page / graph wing -->
+  <path d="M870 251C846 233 824 211 801 186C778 159 759 130 743 98C736 84 718 84 710 98C701 114 695 135 692 162V272C712 259 750 243 789 234C817 227 845 225 870 251Z"
+        fill="url(#inkgrad)"/>
+  <path d="M890 245C855 221 821 190 792 154C768 124 749 92 734 58"
+        stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M858 240C831 217 805 191 781 160C762 136 745 109 732 80"
+        stroke="#F3E1B6" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M842 233C814 205 787 175 765 145"
+        stroke="#D9B778" stroke-width="4.2" stroke-linecap="round" stroke-opacity="0.78"/>
+
+  <!-- central spine / data trunk -->
+  <path d="M700 58V286" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M675 116L700 86L725 116" stroke="#F1D9A1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M676 178H724" stroke="#DAB46D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M676 214H724" stroke="#DAB46D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M700 122C700 122 666 141 636 159C612 173 585 187 559 199" stroke="#F1D9A1" stroke-width="3.6" stroke-linecap="round" opacity="0.92"/>
+  <path d="M700 144C700 144 739 160 770 178C796 193 824 205 846 211" stroke="#D9B778" stroke-width="3.6" stroke-linecap="round" opacity="0.9"/>
+  <path d="M700 170C700 170 664 185 633 199C608 210 586 220 567 229" stroke="#E8D2A1" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <path d="M700 192C700 192 736 205 767 218C793 229 816 239 835 248" stroke="#D8B36E" stroke-width="3" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- graph nodes -->
+  <g opacity="0.98">
+    <path d="M746 96L790 120L829 104L857 137L834 173L782 169L746 130L746 96Z" stroke="#6FA5B0" stroke-width="2.4"/>
+    <path d="M729 144L764 176L809 203L847 193" stroke="#5D8D99" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M764 176L782 169L809 203" stroke="#76ABB5" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- subtle node glows -->
+  <g filter="url(#nodeBlur)" opacity="0.9">
+    <circle cx="559" cy="199" r="7" fill="#D5AE63"/>
+    <circle cx="567" cy="229" r="5.7" fill="#E2C27A"/>
+    <circle cx="790" cy="120" r="6.8" fill="#7EBDC8"/>
+    <circle cx="829" cy="104" r="5.8" fill="#9DD4DB"/>
+    <circle cx="857" cy="137" r="5.8" fill="#85BBC7"/>
+    <circle cx="834" cy="173" r="6.2" fill="#9FD7E0"/>
+    <circle cx="782" cy="169" r="5.2" fill="#89C0CB"/>
+    <circle cx="809" cy="203" r="5.6" fill="#6FA8B3"/>
+    <circle cx="847" cy="193" r="5.6" fill="#7BB2BC"/>
+  </g>
+  <g>
+    <circle cx="559" cy="199" r="4.5" fill="url(#nodeGlow)"/>
+    <circle cx="567" cy="229" r="3.5" fill="#E8D1A0"/>
+    <circle cx="790" cy="120" r="4.8" fill="#BDE8EF"/>
+    <circle cx="829" cy="104" r="4" fill="#D9F0F3"/>
+    <circle cx="857" cy="137" r="4" fill="#CDE7EC"/>
+    <circle cx="834" cy="173" r="4.3" fill="#D7F0F4"/>
+    <circle cx="782" cy="169" r="3.6" fill="#C0E7EC"/>
+    <circle cx="809" cy="203" r="3.8" fill="#B0DCE3"/>
+    <circle cx="847" cy="193" r="3.9" fill="#BEE3E8"/>
+  </g>
+
+  <!-- lower facets suggesting architecture -->
+  <path d="M627 289L668 322H732L773 289" stroke="url(#gold)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M652 286L700 319L748 286" stroke="#F1D9A1" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- wordmark -->
+  <text x="700" y="412" text-anchor="middle" fill="#B08644" font-size="31" font-family="'Georgia', 'Times New Roman', serif" letter-spacing="12">FUNDAMENTALS OF</text>
+  <text x="700" y="485" text-anchor="middle" fill="#1B2231" font-size="64" font-family="'Georgia', 'Times New Roman', serif" letter-spacing="3">DATA ENGINEERING</text>
+
+  <!-- divider -->
+  <path d="M460 532H650" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>
+  <path d="M750 532H940" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round" opacity="0.92"/>
+  <path d="M675 532C683 523 691 517 700 517C709 517 717 523 725 532C717 541 709 547 700 547C691 547 683 541 675 532Z" fill="none" stroke="#C89D55" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="700" cy="532" r="2.8" fill="#C89D55"/>
+</svg>

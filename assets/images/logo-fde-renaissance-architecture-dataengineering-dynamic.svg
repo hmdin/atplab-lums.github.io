@@ -1,0 +1,191 @@
+
+<svg width="1600" height="420" viewBox="0 0 1600 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Fundamentals of Data Engineering logo</title>
+  <desc id="desc">An original logo for Fundamentals of Data Engineering combining a hard-edged data architecture emblem with modern learning lattices, arabesque geometry, renaissance-inspired metal tones, and coding motifs.</desc>
+
+  <defs>
+    <linearGradient id="gold" x1="18" y1="20" x2="420" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F3E7C7"/>
+      <stop offset="0.18" stop-color="#DDBA76"/>
+      <stop offset="0.52" stop-color="#B7863E"/>
+      <stop offset="0.80" stop-color="#8F6228"/>
+      <stop offset="1" stop-color="#6D471E"/>
+    </linearGradient>
+
+    <linearGradient id="goldText" x1="520" y1="86" x2="1250" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4E8C9"/>
+      <stop offset="0.20" stop-color="#E2C487"/>
+      <stop offset="0.47" stop-color="#BB8B46"/>
+      <stop offset="0.78" stop-color="#91602A"/>
+      <stop offset="1" stop-color="#714620"/>
+    </linearGradient>
+
+    <linearGradient id="teal" x1="82" y1="72" x2="356" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BEE9E5"/>
+      <stop offset="0.22" stop-color="#67B0AF"/>
+      <stop offset="0.56" stop-color="#1F6E77"/>
+      <stop offset="0.84" stop-color="#174955"/>
+      <stop offset="1" stop-color="#0E2734"/>
+    </linearGradient>
+
+    <linearGradient id="wine" x1="84" y1="60" x2="326" y2="312" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8A3A52"/>
+      <stop offset="0.50" stop-color="#6A283E"/>
+      <stop offset="1" stop-color="#3F1627"/>
+    </linearGradient>
+
+
+    <linearGradient id="dataTransient" x1="498" y1="98" x2="1268" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#241412"/>
+      <stop offset="0.18" stop-color="#5A232A"/>
+      <stop offset="0.38" stop-color="#8A4A3B"/>
+      <stop offset="0.56" stop-color="#C28A4C"/>
+      <stop offset="0.74" stop-color="#2B6C6F"/>
+      <stop offset="0.88" stop-color="#42527C"/>
+      <stop offset="1" stop-color="#251716"/>
+    </linearGradient>
+
+    <linearGradient id="dataSheen" x1="590" y1="124" x2="1170" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F0D7A2" stop-opacity="0.00"/>
+      <stop offset="0.22" stop-color="#F6E7C4" stop-opacity="0.32"/>
+      <stop offset="0.52" stop-color="#E7C98D" stop-opacity="0.18"/>
+      <stop offset="0.78" stop-color="#B8D7D6" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#F0D7A2" stop-opacity="0.00"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 135) rotate(90) scale(160 160)">
+      <stop offset="0" stop-color="#D8C393" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#B7863E" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#B7863E" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#102532" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+
+    <pattern id="dotField" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#B08A43" fill-opacity="0.22"/>
+    </pattern>
+
+    <symbol id="rosette" viewBox="-60 -60 120 120">
+      <g opacity="0.95">
+        <path d="M0 -50L8 -18L40 -40L18 -8L50 0L18 8L40 40L8 18L0 50L-8 18L-40 40L-18 8L-50 0L-18 -8L-40 -40L-8 -18L0 -50Z" fill="url(#gold)"/>
+        <circle r="25" fill="none" stroke="#F2E0B9" stroke-opacity="0.80" stroke-width="2.8"/>
+        <circle r="11" fill="url(#teal)" stroke="#EAD6A8" stroke-width="2"/>
+      </g>
+    </symbol>
+  </defs>
+
+  <!-- emblem -->
+  <g transform="translate(36 26)" filter="url(#shadow)">
+    <path d="M183 8C147 49 97 78 68 130C40 180 28 238 28 336H338C338 238 326 180 298 130C269 78 219 49 183 8Z" fill="url(#halo)"/>
+
+    <!-- outer pointed arch -->
+    <path d="M183 10C148 48 100 78 72 127C46 173 34 230 34 334H332C332 230 320 173 294 127C266 78 218 48 183 10Z" fill="rgba(255,255,255,0.04)"/>
+    <path d="M183 10C148 48 100 78 72 127C46 173 34 230 34 334H332C332 230 320 173 294 127C266 78 218 48 183 10Z" fill="url(#dotField)" opacity="0.28"/>
+    <path d="M183 10C148 48 100 78 72 127C46 173 34 230 34 334H332C332 230 320 173 294 127C266 78 218 48 183 10Z" stroke="url(#gold)" stroke-width="4"/>
+
+    <!-- inner arch -->
+    <path d="M183 38C154 70 114 95 91 139C69 180 58 231 58 311H308C308 231 297 180 275 139C252 95 212 70 183 38Z" fill="url(#teal)" fill-opacity="0.12" stroke="#E7D4AE" stroke-opacity="0.62" stroke-width="2.2"/>
+
+    <!-- renaissance corner flourishes -->
+    <path d="M86 120C98 104 117 97 134 102C118 105 106 114 100 128C110 127 119 131 125 139C111 134 95 137 86 148" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M280 120C268 104 249 97 232 102C248 105 260 114 266 128C256 127 247 131 241 139C255 134 271 137 280 148" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+
+    <!-- rosette / attention nucleus -->
+    <g transform="translate(183 116)">
+      <use href="#rosette" width="120" height="120" x="-60" y="-60"/>
+      <circle r="68" fill="none" stroke="#B08A43" stroke-opacity="0.20" stroke-dasharray="3 10"/>
+    </g>
+
+    <!-- transformer-like lattice -->
+    <g stroke="#EAD7AD" stroke-width="2.1" stroke-linecap="round">
+      <path d="M98 142L142 118L183 134L223 118L268 142"/>
+      <path d="M110 164L152 141L183 154L214 141L256 164"/>
+      <path d="M123 186L161 166L183 177L205 166L243 186"/>
+      <path d="M142 118L152 141L161 166"/>
+      <path d="M183 134L183 154L183 177"/>
+      <path d="M223 118L214 141L205 166"/>
+    </g>
+    <g fill="url(#gold)">
+      <circle cx="98" cy="142" r="4.4"/><circle cx="142" cy="118" r="4.4"/><circle cx="183" cy="134" r="4.4"/><circle cx="223" cy="118" r="4.4"/><circle cx="268" cy="142" r="4.4"/>
+      <circle cx="110" cy="164" r="4.1"/><circle cx="152" cy="141" r="4.1"/><circle cx="183" cy="154" r="4.1"/><circle cx="214" cy="141" r="4.1"/><circle cx="256" cy="164" r="4.1"/>
+      <circle cx="123" cy="186" r="3.8"/><circle cx="161" cy="166" r="3.8"/><circle cx="183" cy="177" r="3.8"/><circle cx="205" cy="166" r="3.8"/><circle cx="243" cy="186" r="3.8"/>
+    </g>
+
+    <!-- orchestration spine -->
+    <g>
+      <path d="M183 185V302" stroke="url(#gold)" stroke-width="4.6" stroke-linecap="round"/>
+      <rect x="170" y="208" width="26" height="16" rx="6" fill="url(#wine)" stroke="#E6D1A2" stroke-width="1.6"/>
+      <rect x="165" y="240" width="36" height="18" rx="6" fill="url(#teal)" stroke="#E6D1A2" stroke-width="1.8"/>
+      <rect x="171" y="276" width="24" height="15" rx="6" fill="url(#wine)" stroke="#E6D1A2" stroke-width="1.4"/>
+    </g>
+
+    <!-- data planes -->
+    <g>
+      <path d="M87 218L183 202L279 218L245 236L149 249L87 236Z" fill="url(#wine)" fill-opacity="0.60" stroke="url(#gold)" stroke-width="2.4"/>
+      <path d="M76 252L183 236L290 252L252 274L145 289L76 274Z" fill="url(#teal)" fill-opacity="0.62" stroke="url(#gold)" stroke-width="2.4"/>
+      <path d="M65 292L183 275L301 292L259 317L141 333L65 317Z" fill="#102532" fill-opacity="0.92" stroke="url(#gold)" stroke-width="2.5"/>
+
+      <path d="M87 236L87 218M149 249L149 231M245 236L245 218M279 218L279 236" stroke="#E7D4AE" stroke-opacity="0.50" stroke-width="1.3"/>
+      <path d="M76 274L76 252M145 289L145 268M252 274L252 252M290 252L290 274" stroke="#E7D4AE" stroke-opacity="0.46" stroke-width="1.3"/>
+      <path d="M65 317L65 292M141 333L141 309M259 317L259 292M301 292L301 317" stroke="#E7D4AE" stroke-opacity="0.42" stroke-width="1.3"/>
+    </g>
+
+    <!-- compute towers -->
+    <g>
+      <rect x="98" y="232" width="20" height="60" rx="6" fill="url(#teal)" stroke="#E9D8B3" stroke-width="1.7"/>
+      <rect x="126" y="226" width="18" height="79" rx="6" fill="#163847" stroke="#E9D8B3" stroke-width="1.7"/>
+      <rect x="222" y="226" width="18" height="79" rx="6" fill="#163847" stroke="#E9D8B3" stroke-width="1.7"/>
+      <rect x="248" y="232" width="20" height="60" rx="6" fill="url(#teal)" stroke="#E9D8B3" stroke-width="1.7"/>
+
+      <path d="M108 232V214M135 226V208M231 226V208M258 232V214" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="108" cy="214" r="3.6" fill="url(#gold)"/>
+      <circle cx="135" cy="208" r="3.6" fill="url(#gold)"/>
+      <circle cx="231" cy="208" r="3.6" fill="url(#gold)"/>
+      <circle cx="258" cy="214" r="3.6" fill="url(#gold)"/>
+    </g>
+
+    <!-- coding glyph rails -->
+    <g opacity="0.92" transform="translate(0 2)">
+      <path d="M57 250L31 266L57 282" stroke="url(#gold)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M309 250L335 266L309 282" stroke="url(#gold)" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M167 300L186 233L203 300" stroke="#E7D3AB" stroke-width="3.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- ornamental base / manuscript bar -->
+    <g transform="translate(83 338)">
+      <path d="M0 0H200" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M100 -14C111 -4 121 0 133 0C121 0 111 4 100 14C89 4 79 0 67 0C79 0 89 -4 100 -14Z" fill="url(#wine)" stroke="#E7D3AB" stroke-width="1.7"/>
+      <circle cx="40" cy="0" r="4.5" fill="url(#gold)"/>
+      <circle cx="160" cy="0" r="4.5" fill="url(#gold)"/>
+      <circle cx="12" cy="0" r="3.3" fill="#1F6E77"/>
+      <circle cx="188" cy="0" r="3.3" fill="#1F6E77"/>
+    </g>
+  </g>
+
+  <!-- title block -->
+  <g transform="translate(500 56)">
+    <path d="M0 110H34L46 96L58 110H92" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity="0.95"/>
+    <path d="M770 110H736L724 96L712 110H678" stroke="url(#gold)" stroke-width="3" stroke-linecap="round" opacity="0.95"/>
+
+    <text x="110" y="68" fill="#3A241E" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="7.2" stroke="#6A2C31" stroke-opacity="0.18" stroke-width="0.8" paint-order="stroke fill">FUNDAMENTALS OF</text>
+
+    <g>
+      <text x="0" y="172" fill="url(#dataTransient)" font-family="Georgia, 'Times New Roman', serif" font-size="116" font-weight="800" letter-spacing="0.45" stroke="#3E1D20" stroke-opacity="0.28" stroke-width="1.35" paint-order="stroke fill">Data Engineering</text>
+      <text x="0" y="172" fill="url(#dataSheen)" font-family="Georgia, 'Times New Roman', serif" font-size="116" font-weight="800" letter-spacing="0.45" opacity="0.95">Data Engineering</text>
+    </g>
+
+    <path d="M5 214H798" stroke="#1F5F68" stroke-opacity="0.28" stroke-width="1.8"/>
+    <path d="M104 241H698" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round" opacity="0.95"/>
+    <path d="M220 241L246 227L272 241L298 227L324 241" stroke="#1F5F68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+    <path d="M478 241L504 227L530 241L556 227L582 241" stroke="#1F5F68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+
+    <text x="126" y="296" fill="#341E1B" font-family="'Courier New', monospace" font-size="25" letter-spacing="1.15">
+      &lt;/&gt; <tspan font-weight="700">pipelines</tspan> · <tspan font-weight="700">orchestration</tspan> · <tspan font-weight="700">modern learning</tspan>
+    </text>
+  </g>
+</svg>

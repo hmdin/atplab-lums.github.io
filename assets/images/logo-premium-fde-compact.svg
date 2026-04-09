@@ -1,0 +1,37 @@
+<svg width="900" height="290" viewBox="0 0 900 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold2" x1="296" y1="16" x2="573" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D6AF68"/>
+      <stop offset="0.4" stop-color="#F1DBA6"/>
+      <stop offset="0.75" stop-color="#B48537"/>
+      <stop offset="1" stop-color="#8A6328"/>
+    </linearGradient>
+    <linearGradient id="teal2" x1="347" y1="39" x2="539" y2="151" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2B6971"/>
+      <stop offset="1" stop-color="#173E4C"/>
+    </linearGradient>
+    <radialGradient id="halo2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 74) rotate(90) scale(64 136)">
+      <stop offset="0" stop-color="#FFF8ED" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF8ED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="450" cy="72" rx="125" ry="58" fill="url(#halo2)"/>
+  <path d="M327 129C362 127 397 138 431 152C444 157 448 160 450 163C452 160 456 157 469 152C503 138 538 127 573 129" stroke="url(#gold2)" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M364 127C395 107 425 81 445 38C447 34 453 34 455 38C475 81 505 107 536 127" stroke="url(#gold2)" stroke-width="6.2" stroke-linecap="round"/>
+  <path d="M450 37V148" stroke="url(#gold2)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M376 121C396 106 415 86 432 60" stroke="#EED8AB" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M524 121C504 106 485 86 468 60" stroke="#EED8AB" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M383 126C403 118 422 116 442 128" stroke="url(#teal2)" stroke-width="15" stroke-linecap="round" opacity="0.95"/>
+  <path d="M517 126C497 118 478 116 458 128" stroke="#1D2434" stroke-width="15" stroke-linecap="round" opacity="0.98"/>
+  <path d="M450 76C450 76 427 89 407 99C394 105 382 109 372 113" stroke="#F1D9A1" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M450 92C450 92 472 103 492 113C505 119 518 124 529 128" stroke="#D6B06C" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M491 74L515 86L534 77L550 94L540 112L513 109L491 90V74Z" stroke="#7DAFB9" stroke-width="1.8"/>
+  <circle cx="372" cy="113" r="3.2" fill="#E7C980"/>
+  <circle cx="515" cy="86" r="3.3" fill="#BEE9EF"/>
+  <circle cx="534" cy="77" r="2.8" fill="#D9F0F3"/>
+  <circle cx="550" cy="94" r="2.8" fill="#CAE7EC"/>
+  <circle cx="540" cy="112" r="3" fill="#D7F0F4"/>
+  <circle cx="513" cy="109" r="2.5" fill="#BFE6EC"/>
+  <text x="450" y="222" text-anchor="middle" fill="#B08644" font-size="22" font-family="Georgia, 'Times New Roman', serif" letter-spacing="8">FUNDAMENTALS OF</text>
+  <text x="450" y="267" text-anchor="middle" fill="#172131" font-size="42" font-family="Georgia, 'Times New Roman', serif" letter-spacing="2">DATA ENGINEERING</text>
+</svg>
